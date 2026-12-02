@@ -1,0 +1,6 @@
+{
+  "name": "FieldCollect",
+  "description": "Offline-first field survey and household data collection platform for NGOs and researchers with encrypted local storage, conflict-safe synchronization, GPS mapping, and quality analytics.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
